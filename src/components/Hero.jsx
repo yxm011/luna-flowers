@@ -13,7 +13,7 @@ const Hero = () => {
                 Toxumdan Təbəssümə
               </p>
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-gray-900 leading-tight">
-                Hər ləçək davamlılıq hekayəsi danışır
+                Buketlər xüsusi anlarınız üçün ♥️
               </h1>
             </div>
             

@@ -10,7 +10,7 @@ const AboutPage = () => {
             Haqqımızda
           </h1>
           <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-            Gard Buket - Hər ləçək davamlılıq hekayəsi danışır
+            Luna Flowers - Buketlər xüsusi anlarınız üçün ♥️
           </p>
         </div>
 
@@ -28,7 +28,7 @@ const AboutPage = () => {
                   <div className="text-8xl">🌷</div>
                 </div>
                 <div className="bg-white/90 backdrop-blur-sm rounded-2xl p-6 text-center">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">Gard Buket</h3>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-2">Luna Flowers</h3>
                   <p className="text-gray-700">Bakının ən gözəl gül mağazası</p>
                 </div>
               </div>
@@ -41,7 +41,7 @@ const AboutPage = () => {
                 Bizim Hekayəmiz
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-4">
-                Gard Buket olaraq, hər bir çiçəyin öz hekayəsi olduğuna inanırıq. 
+                Luna Flowers olaraq, hər bir çiçəyin öz hekayəsi olduğuna inanırıq. 
                 Biz sizin xüsusi anlarınızı ən təzə və gözəl güllərlə bəzəmək üçün buradayıq.
               </p>
               <p className="text-gray-600 text-lg leading-relaxed mb-4">
@@ -103,10 +103,10 @@ const AboutPage = () => {
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Telefon</h3>
               <a 
-                href="tel:+994702197070"
+                href="tel:+994702829097"
                 className="text-pink-600 hover:text-pink-700 font-medium"
               >
-                +994 (70) 219 70 70
+                +994 (70) 282 90 97
               </a>
             </div>
 
@@ -116,12 +116,12 @@ const AboutPage = () => {
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Instagram</h3>
               <a 
-                href="https://instagram.com/gard.buket"
+                href="https://www.instagram.com/lunaflowers.baku"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-pink-600 hover:text-pink-700 font-medium"
               >
-                @gard.buket
+                @lunaflowers.baku
               </a>
             </div>
 
@@ -131,7 +131,7 @@ const AboutPage = () => {
               </div>
               <h3 className="font-bold text-gray-900 mb-2">İş Saatları</h3>
               <p className="text-gray-600">Hər gün</p>
-              <p className="text-gray-600 font-medium">9:00 - 02:00</p>
+              <p className="text-gray-600 font-medium">9:00 - 00:00</p>
             </div>
 
             <div className="text-center">
@@ -167,7 +167,7 @@ const AboutPage = () => {
             Bizimlə əlaqə saxlayın!
           </p>
           <a
-            href="https://api.whatsapp.com/send/?phone=994702197070&text=Salam!%20Xüsusi%20sifariş%20haqqında%20məlumat%20almaq%20istəyirəm.&type=phone_number&app_absent=0"
+            href="https://api.whatsapp.com/send/?phone=994702829097&text=Salam!%20Xüsusi%20sifariş%20haqqında%20məlumat%20almaq%20istəyirəm.&type=phone_number&app_absent=0"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-white text-pink-600 px-8 py-4 rounded-full hover:bg-pink-50 transition-all duration-200 font-bold text-lg shadow-xl"

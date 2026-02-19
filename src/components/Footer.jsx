@@ -24,7 +24,7 @@ const Footer = () => {
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Gard Buket Location"
+              title="Luna Flowers Location"
             ></iframe>
           </div>
 
@@ -46,9 +46,9 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           <div>
-            <h3 className="text-2xl font-serif font-bold mb-4">Gard Buket.</h3>
+            <h3 className="text-2xl font-serif font-bold mb-4">Luna Flowers.</h3>
             <p className="text-gray-400">
-              Hər ləçək davamlılıq hekayəsi danışır
+              Buketlər xüsusi anlarınız üçün ♥️
             </p>
           </div>
 
@@ -56,20 +56,20 @@ const Footer = () => {
             <h4 className="font-bold text-lg mb-4">Əlaqə</h4>
             <div className="space-y-3">
               <a 
-                href="tel:+994702197070"
+                href="tel:+994702829097"
                 className="flex items-center gap-2 text-gray-400 hover:text-pink-400 transition-colors"
               >
                 <Phone size={18} />
-                <span>+994 (70) 219 70 70</span>
+                <span>+994 (70) 282 90 97</span>
               </a>
               <a 
-                href="https://instagram.com/gard.buket"
+                href="https://www.instagram.com/lunaflowers.baku"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-gray-400 hover:text-pink-400 transition-colors"
               >
                 <Instagram size={18} />
-                <span>@gard.buket</span>
+                <span>@lunaflowers.baku</span>
               </a>
             </div>
           </div>
@@ -79,7 +79,7 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center gap-2 text-gray-400">
                 <Clock size={18} />
-                <span>9:00 - 02:00</span>
+                <span>9:00 - 00:00</span>
               </div>
               <div className="flex items-center gap-2 text-gray-400">
                 <span>🕊️</span>
@@ -97,7 +97,7 @@ const Footer = () => {
               className="flex items-start gap-2 text-gray-400 hover:text-pink-400 transition-colors"
             >
               <MapPin size={18} className="flex-shrink-0 mt-1" />
-              <span>Xəritədə bax</span>
+              <span>99b Mirəli Qaşqay, Bakı</span>
             </a>
           </div>
         </div>
@@ -105,7 +105,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-gray-400 text-sm">
-              © 2024 Gard Buket. Bütün hüquqlar qorunur.
+              © 2024 Luna Flowers. Bütün hüquqlar qorunur.
             </p>
             <div className="flex gap-6">
               <a href="#" className="text-gray-400 hover:text-pink-400 transition-colors text-sm">
@@ -121,7 +121,7 @@ const Footer = () => {
         <div className="mt-8 text-center">
           <div className="inline-flex items-center gap-4 text-2xl">
             <span>🌸</span>
-            <span>+994 (70) 219 70 70</span>
+            <span>+994 (70) 282 90 97</span>
           </div>
         </div>
       </div>

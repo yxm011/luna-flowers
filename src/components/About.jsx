@@ -11,7 +11,7 @@ const About = () => {
               Haqqımızda
             </h2>
             <p className="text-gray-600 text-lg leading-relaxed mb-6">
-              Gard Buket olaraq, hər bir çiçəyin öz hekayəsi olduğuna inanırıq. 
+              Luna Flowers olaraq, hər bir çiçəyin öz hekayəsi olduğuna inanırıq. 
               Biz sizin xüsusi anlarınızı ən təzə və gözəl güllərlə bəzəmək üçün buradayıq.
             </p>
             <p className="text-gray-600 text-lg leading-relaxed mb-8">
@@ -36,7 +36,7 @@ const About = () => {
                 </div>
                 <div>
                   <h3 className="font-bold text-gray-900 mb-1">İş Saatları</h3>
-                  <p className="text-gray-600">Hər gün 9:00-dan 02:00-a kimi</p>
+                  <p className="text-gray-600">Hər gün 9:00-dan 00:00-a kimi</p>
                 </div>
               </div>
 

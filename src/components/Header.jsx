@@ -17,7 +17,7 @@ const Header = () => {
         <div className="flex justify-between items-center py-4">
           <Link to="/" className="flex items-center">
             <h1 className="text-2xl sm:text-3xl font-serif font-bold text-gray-800 hover:text-pink-600 transition-colors">
-              Gard Buket.
+              Luna Flowers.
             </h1>
           </Link>
 
@@ -35,11 +35,11 @@ const Header = () => {
 
           <div className="hidden md:flex items-center">
             <a
-              href="tel:+994702197070"
+              href="tel:+994702829097"
               className="flex items-center gap-2 px-4 py-2 border-2 border-gray-300 rounded-full hover:border-pink-500 transition-colors duration-200"
             >
               <Phone size={18} />
-              <span className="font-medium">+994 (70) 219 70 70</span>
+              <span className="font-medium">+994 (70) 282 90 97</span>
             </a>
           </div>
 
@@ -65,11 +65,11 @@ const Header = () => {
                 </Link>
               ))}
               <a
-                href="tel:+994702197070"
+                href="tel:+994702829097"
                 className="flex items-center gap-2 px-4 py-2 border-2 border-gray-300 rounded-full hover:border-pink-500 transition-colors duration-200 w-fit"
               >
                 <Phone size={18} />
-                <span className="font-medium">+994 (70) 219 70 70</span>
+                <span className="font-medium">+994 (70) 282 90 97</span>
               </a>
             </nav>
           </div>
