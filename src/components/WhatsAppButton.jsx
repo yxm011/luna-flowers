@@ -2,7 +2,7 @@ import React from 'react'
 import { MessageCircle } from 'lucide-react'
 
 const WhatsAppButton = () => {
-  const whatsappUrl = 'https://api.whatsapp.com/send/?phone=994702829097&text&type=phone_number&app_absent=0'
+  const whatsappUrl = 'https://wa.me/994702829097'
 
   return (
     <a

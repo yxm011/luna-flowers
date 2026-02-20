@@ -140,7 +140,7 @@ const AboutPage = () => {
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Ünvan</h3>
               <a 
-                href="https://maps.app.goo.gl/DmVg145cYKkoaRys6"
+                href="https://maps.app.goo.gl/UXvieScKyiwNbaUEA"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-pink-600 hover:text-pink-700 font-medium"
@@ -167,7 +167,7 @@ const AboutPage = () => {
             Bizimlə əlaqə saxlayın!
           </p>
           <a
-            href="https://api.whatsapp.com/send/?phone=994702829097&text=Salam!%20Xüsusi%20sifariş%20haqqında%20məlumat%20almaq%20istəyirəm.&type=phone_number&app_absent=0"
+            href="https://wa.me/994702829097?text=Salam!%20Xüsusi%20sifariş%20haqqında%20məlumat%20almaq%20istəyirəm."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-white text-pink-600 px-8 py-4 rounded-full hover:bg-pink-50 transition-all duration-200 font-bold text-lg shadow-xl"

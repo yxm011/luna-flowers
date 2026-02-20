@@ -17,7 +17,7 @@ const Footer = () => {
           
           <div className="rounded-3xl overflow-hidden shadow-2xl">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.0!2d49.8!3d40.4!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDI0JzAwLjAiTiA0OcKwNDgnMDAuMCJF!5e0!3m2!1sen!2saz!4v1234567890"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.2542847447777!2d49.82687407608577!3d40.38464967144089!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307d9c8c8c8c8d%3A0x8c8c8c8c8c8c8c8c!2s99b%20Mir%C9%99li%20Qa%C5%9Fqay%2C%20Baku%2C%20Azerbaijan!5e0!3m2!1sen!2saz!4v1708444444444"
               width="100%"
               height="450"
               style={{ border: 0 }}
@@ -30,7 +30,7 @@ const Footer = () => {
 
           <div className="mt-8 text-center">
             <a
-              href="https://maps.app.goo.gl/DmVg145cYKkoaRys6"
+              href="https://maps.app.goo.gl/UXvieScKyiwNbaUEA"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-pink-500 text-white px-8 py-4 rounded-full hover:bg-pink-600 transition-all duration-200 shadow-lg hover:shadow-xl font-medium text-lg"
@@ -91,7 +91,7 @@ const Footer = () => {
           <div>
             <h4 className="font-bold text-lg mb-4">Ünvan</h4>
             <a 
-              href="https://maps.app.goo.gl/DmVg145cYKkoaRys6"
+              href="https://maps.app.goo.gl/UXvieScKyiwNbaUEA"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-start gap-2 text-gray-400 hover:text-pink-400 transition-colors"

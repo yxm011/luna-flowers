@@ -67,7 +67,7 @@ export const CartProvider = ({ children }) => {
     message += `\nCəmi: ${getCartTotal()} AZN\n\nBu sifarişi təsdiqləyə bilərsinizmi?`
     
     const encodedMessage = encodeURIComponent(message)
-    const whatsappUrl = `https://api.whatsapp.com/send/?phone=994702197070&text=${encodedMessage}&type=phone_number&app_absent=0`
+    const whatsappUrl = `https://wa.me/994702829097?text=${encodedMessage}`
     
     window.open(whatsappUrl, '_blank')
   }

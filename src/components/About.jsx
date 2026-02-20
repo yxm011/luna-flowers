@@ -47,7 +47,7 @@ const About = () => {
                 <div>
                   <h3 className="font-bold text-gray-900 mb-1">Ünvan</h3>
                   <a 
-                    href="https://maps.app.goo.gl/DmVg145cYKkoaRys6"
+                    href="https://maps.app.goo.gl/UXvieScKyiwNbaUEA"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-pink-600 hover:text-pink-700 underline"
